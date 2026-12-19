@@ -11,7 +11,6 @@ the same engineering principles and vision.
 
 | Organization | Focus | Status |
 |---|---|---|
-| [NitroBrain](https://github.com/NitroBrain) | Core software products and developer tools | Active |
 | [NitroBrainLabs](https://github.com/NitroBrainLabs) | Software engineering education and learning | Active |
 | [NitroScript](https://github.com/NitroScript) | Programming language and language tooling | Development |
 | [Nitro-OS](https://github.com/Nitro-OS) | Developer-focused Linux operating system | Active |
