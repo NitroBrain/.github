@@ -16,6 +16,6 @@ the same engineering principles and vision.
 | [NitroScript](https://github.com/NitroScript) | Programming language and language tooling | Development |
 | [Nitro-OS](https://github.com/Nitro-OS) | Developer-focused Linux operating system | Active |
 | [NitroShell](https://github.com/NitroShell) | Modern shell and terminal tooling | Paused |
-| [NitroUI](https://github.com/NitroUI) | UI library and design system | Development |
+| [NitroUI](https://github.com/NitroUI) | UI library and design system | Active |
 | [NitroVerse](https://github.com/NitroVerse) | Creative technology and experimental projects | Paused |
 | [NitroVim](https://github.com/NitroVim) | Neovim distribution, plugins, and configuration | Active |
